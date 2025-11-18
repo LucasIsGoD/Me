@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Analíticas de Instagram</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="auth-container" class="container">
+        <header>
+            <h1>Bienvenido al Dashboard de Analíticas de Instagram</h1>
+            <p>Por favor, inicia sesión para ver tus estadísticas.</p>
+            <a href="http://127.0.0.1:5001/login" class="login-button">Iniciar Sesión con Instagram</a>
+        </header>
+    </div>
+
+    <div id="dashboard-container" class="container" style="display: none;">
+        <header>
+            <h1>Dashboard de Analíticas de Instagram</h1>
+            <a href="http://127.0.0.1:5001/logout" class="logout-button">Cerrar Sesión</a>
+        </header>
+        <main>
+            <section class="kpis">
+                <div class="kpi-card">
+                    <h3>Total de Seguidores</h3>
+                    <p id="total-followers">--</p>
+                </div>
+                <div class="kpi-card">
+                    <h3>Tasa de Engagement</h3>
+                    <p id="engagement-rate">--%</p>
+                </div>
+                <div class="kpi-card">
+                    <h3>Promedio de Likes</h3>
+                    <p id="avg-likes">--</p>
+                </div>
+                <div class="kpi-card">
+                    <h3>Promedio de Comentarios</h3>
+                    <p id="avg-comments">--</p>
+                </div>
+            </section>
+            <section class="charts">
+                <div class="chart-container">
+                    <h3>Crecimiento de Seguidores</h3>
+                    <canvas id="follower-growth-chart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Publicaciones con Mejor Rendimiento</h3>
+                    <canvas id="best-posts-chart"></canvas>
+                </div>
+            </section>
+            <section class="recommendations">
+                <h2>Recomendaciones</h2>
+                <div id="recommendations-content">
+                    <p>Aquí se mostrarán recomendaciones basadas en tus datos para ayudarte a crecer.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+    <footer>
+        © 2025 zenlukxs. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
