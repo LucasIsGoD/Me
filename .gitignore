@@ -1,0 +1,12 @@
+# Environment variables
+backend/.env
+
+# Log files
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
